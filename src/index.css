@@ -8,23 +8,15 @@
     background-color: #0B0B0A;
     color: #F5F2EB;
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
   }
 
-  ::-webkit-scrollbar {
-    width: 6px;
-  }
-
-  ::-webkit-scrollbar-track {
-    background: #0B0B0A;
-  }
-
-  ::-webkit-scrollbar-thumb {
-    background: rgba(200, 176, 142, 0.35);
-    border-radius: 9999px;
-  }
-
-  ::-webkit-scrollbar-thumb:hover {
-    background: rgba(200, 176, 142, 0.65);
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
   }
 }
 
